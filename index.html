@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f0fff4; /* light green background */
+      color: #333;
+    }
+    header {
+      background: #2e8b57; /* green header */
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+    h2 {
+      margin-bottom: 20px;
+      color: #2e8b57;
+    }
+    .projects {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      width: 250px;
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    }
+    footer {
+      text-align: center;
+      background: #2e8b57; /* green footer */
+      color: white;
+      padding: 15px;
+      margin-top: 20px;
+    }
+    button {
+      padding: 10px 15px;
+      border: none;
+      border-radius: 6px;
+      background: #2e8b57; /* green button */
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #226644; /* darker green on hover */
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ASWIN S</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I’m a STUDENT learning HTML, CSS, and JavaScript. I enjoy building simple, clean, and functional websites.</p>
+  </section>
+
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Project 1</h3>
+        <p>A simple website made with HTML & CSS.</p>
+      </div>
+      <div class="card">
+        <h3>Project 2</h3>
+        <p>JavaScript app with interactive features.</p>
+      </div>
+      <div class="card">
+        <h3>Project 3</h3>
+        <p>Responsive design for mobile & desktop.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:example@email.com">example@email.com</a></p>
+    <button onclick="showMessage()">Click Me!</button>
+    <p id="msg"></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 ASWIN S</p>
+  </footer>
+
+  <script>
+    function showMessage() {
+      document.getElementById("msg").innerHTML = "Thanks for visiting my portfolio!";
+    }
+  </script>
+</body>
+</html>
